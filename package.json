@@ -2,8 +2,8 @@
   "name": "absolutely-light",
   "displayName": "Absolutely Light",
   "description": "克制清透的纯白浅色 VS Code 主题，搭配 #DA7756 珊瑚橙强调色与自包含低眩光语法高亮。",
-  "version": "1.0.0",
-  "publisher": "crh1022",
+  "version": "1.0.1",
+  "publisher": "runhuachen",
   "license": "MIT",
   "engines": {
     "vscode": "^1.70.0"

@@ -56,11 +56,11 @@
     "agentsPanel.background": "#FFFFFF",
     "agentsPanel.border": "#EBEBEB",
 
-    "sideBar.background": "#FFFFFF",
+    "sideBar.background": "#FAFAFA",
     "sideBar.foreground": "#191919",
     "sideBar.border": "#EBEBEB",
     "sideBarTitle.foreground": "#191919",
-    "sideBarSectionHeader.background": "#FFFFFF",
+    "sideBarSectionHeader.background": "#FAFAFA",
     "sideBarSectionHeader.foreground": "#191919",
     "sideBarSectionHeader.border": "#EBEBEB",
 
