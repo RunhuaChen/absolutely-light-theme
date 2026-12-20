@@ -4,7 +4,7 @@
 
 ## 特点
 
-- **纯白无灰雾画布**：编辑器、终端与 `agentsPanel` 采用 `#FFFFFF`，左侧侧边栏、活动栏、标签栏与状态栏使用 `#FAFAFA` 拉开柔和层次，仅用 `#EBEBEB` 细线分隔（VS Code 中左右辅助侧边栏共用 `sideBar.background`）。
+- **纯白无灰雾画布**：编辑器、终端与 `agentsPanel` 采用 `#FFFFFF`，左侧侧边栏、活动栏、标签栏与状态栏使用 `#FCFCFC` 拉开柔和层次，仅用 `#EBEBEB` 细线分隔（VS Code 中左右辅助侧边栏共用 `sideBar.background`）。
 - **零黄偏交互底色**：列表选中、悬停、同词高亮、聊天提问框均采用纯中性浅灰（`#F0F0F0` 至 `#F7F7F7`），避免浅色背景泛黄。
 - **珊瑚橙焦点点缀**：光标、活动标签顶边、焦点边框、主按钮与搜索匹配统一使用 `#DA7756`。
 - **自包含语法与语义高亮**：不依赖 `Light+` 或 `Light Modern`，自带 307 项界面色、34 条 TextMate 规则、27 项语义高亮与校准后的 16 色 ANSI 终端调色板。
@@ -14,7 +14,7 @@
 | 用途 | 色值 |
 | --- | --- |
 | 背景 / 编辑器 / 终端 | `#FFFFFF` |
-| 侧边栏 / 活动栏 / 状态栏 / 非活动标签 | `#FAFAFA` |
+| 侧边栏 / 活动栏 / 状态栏 / 非活动标签 | `#FCFCFC` |
 | 分割线 | `#EBEBEB` |
 | 正文 / 主文字 | `#191919` |
 | 强调色 / 焦点 | `#DA7756` |
@@ -33,7 +33,7 @@
 前往 [Releases](https://github.com/RunhuaChen/absolutely-light-theme/releases) 下载最新的 `absolutely-light-<version>.vsix`，然后执行：
 
 ```bash
-code --install-extension absolutely-light-1.0.1.vsix
+code --install-extension absolutely-light-1.0.2.vsix
 ```
 
 或在 VS Code 扩展面板右上角选择 **从 VSIX 安装...**。
@@ -44,7 +44,7 @@ code --install-extension absolutely-light-1.0.1.vsix
 
 ```bash
 python scripts/package.py
-code --install-extension absolutely-light-1.0.1.vsix --force
+code --install-extension absolutely-light-1.0.2.vsix --force
 ```
 
 ## 启用
